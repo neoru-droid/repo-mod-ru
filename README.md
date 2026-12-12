@@ -6,9 +6,9 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 
 ## Download
 
-- **Video Demo, Screenshots & Mod Menu:** [neoru-droid.github.io/en/games/repo/](https://neoru-droid.github.io/en/games/repo/)
+- **Video Demo, Screenshots & Mod Menu:** [neoru-droid.com/en/games/repo/](https://neoru-droid.com/en/games/repo/)
 - **Free Cheat Engine Table (`.CT` v1.0, +17 reversible scripts, EN + RU):** available right here on [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
-- **Taxman Collector Terminal v1.0 (In-Game Mod Menu):** watch the live demo and open Early Access on [neoru-droid.github.io/en/games/repo/](https://neoru-droid.github.io/en/games/repo/) (7-day Early Access, automatically unlocking here on GitHub Releases on day 8).
+- **Taxman Collector Terminal v1.0 (In-Game Mod Menu):** watch the live demo and open Early Access on [neoru-droid.com/en/games/repo/](https://neoru-droid.com/en/games/repo/) (7-day Early Access, automatically unlocking here on GitHub Releases on day 8).
 
 ## What's Inside
 
@@ -52,9 +52,9 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 
 ## Скачать
 
-- **Видео-демо, скриншоты и мод-меню:** [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/)
+- **Видео-демо, скриншоты и мод-меню:** [neoru-droid.com/games/repo/](https://neoru-droid.com/games/repo/)
 - **Бесплатная таблица для Cheat Engine (`.CT` v1.0, +17 обратимых скриптов, RU + EN):** доступна сразу в [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
-- **Внутриигровое мод-меню «Служебный терминал Налоговика» v1.0:** демо и ссылка на ранний доступ на [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/) (7 дней раннего доступа, на 8-й день открывается бесплатно здесь в GitHub Releases).
+- **Внутриигровое мод-меню «Служебный терминал Налоговика» v1.0:** демо и ссылка на ранний доступ на [neoru-droid.com/games/repo/](https://neoru-droid.com/games/repo/) (7 дней раннего доступа, на 8-й день открывается бесплатно здесь в GitHub Releases).
 
 ## Возможности
 
