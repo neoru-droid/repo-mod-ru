@@ -2,12 +2,13 @@
 
 Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader required) and clean bilingual Cheat Engine table (`.CT`) for **R.E.P.O.** (`v0.5.4`), designed for solo runs and private lobbies with friends.
 
-[Русская версия ниже](#ru)
+[Русский ↓](#user-content-ru)
 
 ## Download
 
-- **Free Cheat Engine Table (`.CT` v1.0, +17 reversible scripts, EN + RU):** available right here on GitHub Releases and on [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/).
-- **Taxman Collector Terminal v1.0 (In-Game Mod Menu):** 7-day Early Access on [Boosty](https://boosty.to/cd_tixo) (`150 RUB / ~$2`), automatically unlocking for everyone on GitHub Releases on day 8.
+- **Video Demo, Screenshots & Mod Menu:** [neoru-droid.github.io/en/games/repo/](https://neoru-droid.github.io/en/games/repo/)
+- **Free Cheat Engine Table (`.CT` v1.0, +17 reversible scripts, EN + RU):** available right here on [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
+- **Taxman Collector Terminal v1.0 (In-Game Mod Menu):** watch the live demo and open Early Access on [neoru-droid.github.io/en/games/repo/](https://neoru-droid.github.io/en/games/repo/) (7-day Early Access, automatically unlocking here on GitHub Releases on day 8).
 
 ## What's Inside
 
@@ -51,8 +52,9 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 
 ## Скачать
 
-- **Бесплатная таблица для Cheat Engine (`.CT` v1.0, +17 обратимых скриптов, RU + EN):** доступна сразу в GitHub Releases и на странице игры [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/).
-- **Внутриигровое мод-меню «Служебный терминал Налоговика» v1.0:** 7 дней в раннем доступе на [Boosty](https://boosty.to/cd_tixo) (`Поддержка 150 ₽`), на 8-й день открывается всем здесь в GitHub Releases.
+- **Видео-демо, скриншоты и мод-меню:** [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/)
+- **Бесплатная таблица для Cheat Engine (`.CT` v1.0, +17 обратимых скриптов, RU + EN):** доступна сразу в [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
+- **Внутриигровое мод-меню «Служебный терминал Налоговика» v1.0:** демо и ссылка на ранний доступ на [neoru-droid.github.io/games/repo/](https://neoru-droid.github.io/games/repo/) (7 дней раннего доступа, на 8-й день открывается бесплатно здесь в GitHub Releases).
 
 ## Возможности
 
