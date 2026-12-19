@@ -51,10 +51,9 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 Автономное внутриигровое мод-меню (`F1` / геймпад `L3 + R3`, без BepInEx и MelonLoader) и двуязычная таблица для Cheat Engine (`.CT`) для **R.E.P.O.** (`v0.5.4`). Сделано под соло-рейды и приватные лобби с друзьями.
 
 ## Скачать
-
-- **Видео-демо, скриншоты и мод-меню:** [neoru-droid.com/games/repo/](https://neoru-droid.com/games/repo/)
-- **Бесплатная таблица для Cheat Engine (`.CT` v1.0, +17 обратимых скриптов, RU + EN):** доступна сразу в [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
-- **Внутриигровое мод-меню «Служебный терминал Налоговика» v1.0:** демо и ссылка на ранний доступ на [neoru-droid.com/games/repo/](https://neoru-droid.com/games/repo/) (7 дней раннего доступа, на 8-й день открывается бесплатно здесь в GitHub Releases).
+- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/repo-mod-ru/releases/download/v1.0/REPO-TaxmanTerminal-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest)
+- **[Страница игры с видео-демо и установкой](https://neoru-droid.com/games/repo/)** · **[Пост на Boosty](https://boosty.to/cd_tixo/posts/91a9d58a-f87f-4143-af67-0b285eda7d95)**
+- **Обновления и поддержка:** обновления под патчи и другие моды выходят на витрине, поддержать разработку можно добровольно на [Boosty](https://boosty.to/cd_tixo)
 
 ## Возможности
 
