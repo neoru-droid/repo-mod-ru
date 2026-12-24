@@ -7,17 +7,18 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 ## Download
 
 - **Video Demo, Screenshots & Mod Menu:** [neoru-droid.com/en/games/repo/](https://neoru-droid.com/en/games/repo/)
-- **Free Cheat Engine Table (`.CT` v1.0, +17 reversible scripts, EN + RU):** available right here on [GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest).
-- **Taxman Collector Terminal v1.0 (In-Game Mod Menu):** watch the live demo and open Early Access on [neoru-droid.com/en/games/repo/](https://neoru-droid.com/en/games/repo/) (7-day Early Access, automatically unlocking here on GitHub Releases on day 8).
+- **Mod Menu v1.0.1 (ZIP):** [Download REPO-TaxmanTerminal-v1.0.1.zip](https://github.com/neoru-droid/repo-mod-ru/releases/download/v1.0.1/REPO-TaxmanTerminal-v1.0.1.zip) · [All files on GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest)
+- **Free Cheat Engine Table (`.CT` v1.0.1, +17 reversible scripts, EN + RU):** [REPO_CT_RU_EN_v1.0.1.zip](https://github.com/neoru-droid/repo-mod-ru/releases/download/v1.0.1/REPO_CT_RU_EN_v1.0.1.zip)
+- **Demo Video, Screenshots & Install Guide:** [neoru-droid.com/en/games/repo/](https://neoru-droid.com/en/games/repo/) · [Boosty](https://boosty.to/cd_tixo/posts/91a9d58a-f87f-4143-af67-0b285eda7d95)
 
 ## What's Inside
 
-### Cheat Engine Table (`.CT` v1.0, Free Day 0)
+### Cheat Engine Table (`.CT` v1.0.1, Free)
 - **Player & Survival:** God Mode, Restore Full Health, Infinite Stamina, Infinite Jumps, Sprint & Move Speed (`x1.8`), No Tumble & No Grab Overcharge.
 - **Grab, Valuables & Gear:** Super Grab Range (`20m`) & Strength (`x12`), Unbreakable Valuables, Double Held Valuable (`$ x2`), Infinite Batteries & Drone Charges, No Gun Spread / Recoil / Cooldown.
 - **Raid, Shop, Enemies & Camera:** Shop Discount (`~1K`), Add `+$50K` Truck Money, Lower Extraction Quota to `$1K`, Freeze Enemy AI & Easy Monster Grab, One-Hit Kill Enemies, Bright Flashlight & No Camera Shake.
 
-### In-Game Mod Menu: Taxman Collector Terminal v1.0
+### In-Game Mod Menu: Taxman Collector Terminal v1.0.1
 - **Live C.A.R.T. Radar & 3D World ESP (`F2`):** real-time rotating phosphor radar + 3D markers for valuables with `$` prices, monsters with names & HP, extraction points, carts, and lobby teammates.
 - **3D Icon Spawner (`EN / RU` search):** spawn weapons, drones, upgrades, health packs, carts, and floor valuables directly from the game's item database with native 3D icons.
 - **Private Lobby Crew Panel & 13 Upgrades:** inspect teammates' HP/status, heal or revive dead heads in 1 click, teleport to friends/truck/extraction, and grant any of the 13 networked upgrades to yourself or the whole crew.
@@ -27,7 +28,7 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 ## Installation
 
 ### Cheat Engine Table (`.CT`)
-1. Launch **R.E.P.O.** and open `REPO_EN_v1.0.CT` (or `REPO_RU_v1.0.CT`) in Cheat Engine 7.5+.
+1. Launch **R.E.P.O.** and open `REPO_EN_v1.0.1.CT` (or `REPO_RU_v1.0.1.CT`) in Cheat Engine 7.5+.
 2. Attach to `REPO.exe` and enable the options you need one by one (do not use `Ctrl+A`).
 
 ### In-Game Mod Menu (Windows)
@@ -51,18 +52,18 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 Автономное внутриигровое мод-меню (`F1` / геймпад `L3 + R3`, без BepInEx и MelonLoader) и двуязычная таблица для Cheat Engine (`.CT`) для **R.E.P.O.** (`v0.5.4`). Сделано под соло-рейды и приватные лобби с друзьями.
 
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/repo-mod-ru/releases/download/v1.0/REPO-TaxmanTerminal-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest)
+- **[Скачать мод-меню v1.0.1 (ZIP)](https://github.com/neoru-droid/repo-mod-ru/releases/download/v1.0.1/REPO-TaxmanTerminal-v1.0.1.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/repo-mod-ru/releases/latest)
 - **[Страница игры с видео-демо и установкой](https://neoru-droid.com/games/repo/)** · **[Пост на Boosty](https://boosty.to/cd_tixo/posts/91a9d58a-f87f-4143-af67-0b285eda7d95)**
 - **Обновления и поддержка:** обновления под патчи и другие моды выходят на витрине, поддержать разработку можно добровольно на [Boosty](https://boosty.to/cd_tixo)
 
 ## Возможности
 
-### Таблица `.CT` v1.0 (бесплатная база)
+### Таблица `.CT` v1.0.1 (бесплатно)
 - **Игрок и выживание:** бессмертие, полное восстановление здоровья, бесконечная выносливость, бесконечные прыжки, ускоренный бег (`x1.8`), без падений и перегрузки захвата.
 - **Захват, ценности и снаряжение:** супер-захват (`20м`, сила `x12`), неубиваемые ценности, удвоение цены схваченной ценности (`$ x2`), бесконечные батареи и дроны, оружие без разброса, отдачи и задержки.
 - **Рейд, магазин и монстры:** скидка в магазине (`~1K`), `+$50K` в бюджет фургона, квота точки сбора `$1K`, заморозка монстров и лёгкий захват, монстры на 1 удар, яркий фонарик и отключение тряски камеры.
 
-### Мод-меню «Служебный терминал Налоговика» v1.0
+### Мод-меню «Служебный терминал Налоговика» v1.0.1
 - **Живой радар Т.Л.Ж.К. и 3D-сканер поверх мира (`F2`):** круглый фосфорный радар в окне + 3D-маркеры ценностей с ценами `$`, монстров с официальными русскими именами, точек сбора, тележек и напарников.
 - **Спавнер снаряжения и ценностей:** живой поиск RU / EN по базе игры с родными 3D-иконками (оружие, дроны, апгрейды, аптечки, Т.Л.Ж.К., ценности) и спавн перед собой для хоста.
 - **Матрица экипажа и 13 апгрейдов:** живой статус друзей в приватном лобби, лечение и оживление голов в 1 клик, телепорт к напарнику / в фургон / к точке сбора, выдача любого из 13 сетевых апгрейдов себе или всему отряду.
@@ -72,7 +73,7 @@ Standalone in-game mod menu (`F1` / gamepad `L3 + R3`, no BepInEx or MelonLoader
 ## Установка
 
 ### Таблица `.CT`
-1. Запустите **R.E.P.O.** и откройте `REPO_RU_v1.0.CT` в Cheat Engine 7.5+.
+1. Запустите **R.E.P.O.** и откройте `REPO_RU_v1.0.1.CT` в Cheat Engine 7.5+.
 2. Подключитесь к процессу `REPO.exe` и включайте нужные пункты по одному (без `Ctrl+A`).
 
 ### Мод-меню (Windows)
